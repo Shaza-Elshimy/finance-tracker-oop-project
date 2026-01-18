@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1768354374 source:d:\iti\data structure\oop_project\main.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+
+1768504639 source:d:\iti\oop\oop_project\main.cpp
+	<iostream>
+	<fstream>
+	<sstream>
+
